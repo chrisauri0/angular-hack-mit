@@ -1,0 +1,20 @@
+<div class="container">
+  <h1 class="title">Coach AI - ElevenLabs</h1>
+
+  <!-- Mensajes (descomenta si quieres mostrar el historial)
+  <div class="messages">
+    <div *ngFor="let m of messages" class="message">
+      <b>{{ m.role }}:</b> {{ m.text }}
+    </div>
+  </div>
+  -->
+
+  <button (click)="startListening()" class="talk-btn">🎙 Talk</button>
+
+  <div *ngIf="showWorkouts" class="workouts">
+    <h3>Pending Workouts</h3>
+    <ul>
+      <li *ngFor="let w of workouts">{{ w }}</li>
+    </ul>
+  </div>
+</div>
